@@ -20,7 +20,7 @@ const fortunes = [
   "My sources say no",
   "Outlook not so good",
   "Very doubtful",
-]
+];
 
 /* 
 TODO:
@@ -29,3 +29,16 @@ TODO:
   - [ ] generates a random fortune from the fortunes array
   - [ ] shows the fortune in the answer element
 */
+
+const askButton = document.querySelector("#ask-btn");
+const answer = document.querySelector("#answer");
+const eightBall = document.querySelector("#eight-ball");
+const eight = document.querySelector("#eight");
+
+askButton.addEventListener("click", () => {
+  eightBall.style.display = "flex";
+  const randomFortune = Math.floor(Math.random() * fortunes.length);
+  answer.textContent = fortunes[randomFortune];
+  answer.style.display = "flex";
+  eight.style.display = "none";
+});
