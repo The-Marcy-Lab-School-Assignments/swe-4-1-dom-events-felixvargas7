@@ -1,9 +1,11 @@
 # swe-4-1-dom-events
+
 An assignment to practice using the DOM API and Handling Events
 
 # Assignment 4.1 - Document Object Model and Events
 
 **Table of Contents**
+
 - [Reminders](#reminders)
 - [Setup](#setup)
 - [Short Response Questions](#short-response-questions)
@@ -25,7 +27,7 @@ Be mindful of your AI usage on assignments. AI can be a great tool to help your 
 
 **<details><summary>Be Okay With Being "Provisionally Complete"</summary>**
 
-At Marcy, we will deem an assignment as "complete" if you satisfy the requirements listed below. 
+At Marcy, we will deem an assignment as "complete" if you satisfy the requirements listed below.
 
 However, we know many of you will feel the urge to hold off on submitting until your assignment feels 100% perfect. That drive for excellence is an asset!
 
@@ -46,6 +48,7 @@ Learning to move forward with provisional completeness will help you make steady
 For guidance on setting up and submitting this assignment, refer to the Marcy Lab School Docs How-To guide for [Working with Short Response and Coding Assignments](https://marcylabschool.gitbook.io/marcy-lab-school-docs/how-tos/working-with-assignments#how-to-work-on-assignments).
 
 Files to modify are found in the `src/` directory:
+
 - `1-counter-from-scratch/`
 - `2-magic-8-ball/`
 - `3-marcy-music/`
@@ -91,18 +94,20 @@ Note: you do not need to use semantic elements to structure the page
 **Bonus Challenges (3 bonus points):**
 
 As a bonus, turn the app into a game to see how quickly you can click the button!
+
 - [ ] Add a 10-second timer and see how many clicks you can get before the time runs out.
 - [ ] Make the reset button reset the timer and try again
 - [ ] Track and display the high score in a list below the buttons
 
 ## Coding Part 2: Magic 8-Ball
 
-In the `2-magic-8-ball/` folder, a project has been started but we need your help to make it interactive. 
+In the `2-magic-8-ball/` folder, a project has been started but we need your help to make it interactive.
 
 First, get oriented:
-* Open the `index.html` file in your browser to see the magic 8 ball.
-* Study the elements in the HTML file and pay close attention to the classes and ids on the elements.
-* Study the `style.css` file. **Notice that the #answer element has `display:none;` which makes it hidden by default.** 
+
+- Open the `index.html` file in your browser to see the magic 8 ball.
+- Study the elements in the HTML file and pay close attention to the classes and ids on the elements.
+- Study the `style.css` file. **Notice that the #answer element has `display:none;` which makes it hidden by default.**
 
 **Requirements (5 points):**
 
@@ -119,9 +124,10 @@ Now, to make the page interactive you will need to do the following:
 In the `3-marcy-music/` folder, the HTML structure for a music player has been created.
 
 First, get oriented:
-* Open the `index.html` file in your browser to see the Marcy Music app
-* Study the elements in the HTML file and pay close attention to the classes and ids on the elements.
-* Study the `style.css` file. Look for this declaration which shows how a playlist card will look when "selected":
+
+- Open the `index.html` file in your browser to see the Marcy Music app
+- Study the elements in the HTML file and pay close attention to the classes and ids on the elements.
+- Study the `style.css` file. Look for this declaration which shows how a playlist card will look when "selected":
 
   ```css
   .playlist-card.selected {
@@ -129,20 +135,19 @@ First, get oriented:
   }
   ```
 
-* Open the `index.js` file where you will find a `playlists` array full of data to render.
-
+- Open the `index.js` file where you will find a `playlists` array full of data to render.
 
 **Requirements (6 points):**
 
 Your task is to use JavaScript and the DOM to dynamically create the playlist cards and add interactivity such that when you click on a playlist, it will be marked as "selected" and will be shown as "now playing".
 
 - [ ] In `index.js`, for each playlist in the given `playlists` array, create a list item with the playlist title and image:
-    ```html
-    <li class="playlist-card" data-title="Chill Vibes">
-      <img src="./img/playlist-chill.jpg"  alt="Chill Vibes playlist cover" />
-      <p>Chill Vibes</p>
-    </li>
-    ```
+  ```html
+  <li class="playlist-card" data-title="Chill Vibes">
+    <img src="./img/playlist-chill.jpg" alt="Chill Vibes playlist cover" />
+    <p>Chill Vibes</p>
+  </li>
+  ```
 - [ ] Add a click event listener to the playlist cards that:
   - [ ] Adds the `"selected"` class on the clicked playlist card
   - [ ] Sets the `#now-playing-title` span text content to be the title of playlist that was last clicked
